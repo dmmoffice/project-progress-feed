@@ -1,27 +1,29 @@
 {
-  "updated_at": "2026-11-27T22:46:53.414Z",
+  "updated_at": "2026-12-07T02:46:43.618Z",
   "projects": {
     "southpoint_connect": {
       "name": "SouthPoint Connect",
       "progress": 20,
       "previous_progress": 20,
-      "summary": "Early platform development",
-      "next_milestone": "Build core client dashboard"
+      "summary": "Client dashboard built; initial private staging checks passed.",
+      "next_milestone": "Verify staff and client access and what each role can see.",
+      "updated_at": "2026-12-07T02:46:43.618Z"
     },
     "jd_cuts": {
       "name": "JD Cuts",
       "progress": 40,
       "previous_progress": 40,
-      "summary": "Website and booking development",
-      "next_milestone": "Complete booking integration"
+      "summary": "Website deployed and Square Appointments set up.",
+      "next_milestone": "Test a mobile haircut booking with travel-time checks in Square Sandbox.",
+      "updated_at": "2026-12-07T02:46:43.618Z"
     },
     "am_skin_therapy": {
       "name": "AM Skin Therapy",
       "progress": 80,
-      "previous_progress": 70,
-      "summary": "Website deployed; additional services and site presentation refined; booking and final verification remain.",
-      "next_milestone": "Complete live booking integration and final visual and launch testing",
-      "updated_at": "2026-11-27T22:46:53.414Z"
+      "previous_progress": 80,
+      "summary": "Website deployed and service prices updated from Square.",
+      "next_milestone": "Verify the mobile booking flow and confirm the remaining wax membership price.",
+      "updated_at": "2026-12-07T02:46:43.618Z"
     }
   }
 }
